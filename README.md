@@ -1,2 +1,2 @@
-# hello-world
-learn github
+print hello-world
+
